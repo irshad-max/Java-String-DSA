@@ -1,7 +1,7 @@
 import java.util.*;
 public class Main {
     public static void main(String[] args) {
-    String str="swiss";
+    String str="swisss";
     String str1="";
     HashMap<Character,Integer>map=new HashMap<>();
     for(int i=0;i<str.length();i++){
